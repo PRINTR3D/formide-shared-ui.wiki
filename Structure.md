@@ -27,19 +27,19 @@ The `formide.js` library is an API wrapper that implements all calls that can be
 There are different services that can be accessed with this library.
 
 #### Auth
-Implements login functionality and saves access token for all requests.
+Login functionality and access token.
 
 #### Printer
-Implements functions to control a 3D printer and access its queue.
+Control a 3D printer and access its queue.
 
 #### DB
-Implements functions to access files, print jobs, images, materials, slice profiles and printers.
+Access files, print jobs, images, materials, slice profiles and printers.
 
 #### Slicer
 Implements functions to use Katana.
 
 #### Update
-Implements functions to get the current version number of `formide-client`, and also the ability to check and perform software updates.
+Get the current version number of `formide-client`, and also the ability to check and perform software updates.
 
 #### Cloud
-Implement functions to control the Wi-Fi, get a list of networks, connect to any of them, and generate codes to register a device in your Formide account.
+Control the Wi-Fi, get a list of networks, connect to any of them, and generate codes to register a device in your Formide account.
