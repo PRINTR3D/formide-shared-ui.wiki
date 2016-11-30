@@ -9,8 +9,4 @@ Replace the `main.qml` in your file system, and copy `formide.js` which is an AP
 
 
 ### 3. Now you can build your app on top
-todo
-
-
-### 4. Running your app
-todo
+By having a main `StackView` in the `main.qml` page, and building all new pages on top, we make sure the `main.qml` stays the same for all different UIs, since it's the base for all of them.
