@@ -21,7 +21,7 @@ There is a Websocket implemented in the main that connects to Formide and receiv
 
 
 ## 2. The `formide.js` library
-The `formide.js` library is an API wrapper that implements all calls that can be made to `formide-client`, and provides easy implementation, so your app can use functions after importing this library. 
+The `formide.js` library is an API wrapper that implements all calls that can be made to `formide-client`, and provides easy implementation for your Qt app.
 
 ### Structure
 There are different services that can be accessed with this library.
