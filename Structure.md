@@ -1,5 +1,5 @@
 ## 1. The `main.qml` file
-The `main.qml` file is the core of your Qt app. It defines all variables necessary for running the app, such as files, printJobs, list of networks, etc.
+The `main.qml` file is the core of your Qt app. It defines all necessary variables to run the app, such as files, printJobs, list of networks, etc.
 
 And it implements the necessary functions for the main logic, and the calls to Formide. 
 
