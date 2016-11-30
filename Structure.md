@@ -12,7 +12,7 @@ This variables are the ones that store all necessary information to run the app,
 #### Timers
 The timers are used to trigger actions after certain time, like checking the status of the Wi-Fi connection, or checking if there is a USB drive connected to the USB port.
 
-##### Functions
+#### Functions
 The functions at the main file implement most of the logic that the app uses to connect to Formide and getting all the information such as file, print job and queue information.
 
 
