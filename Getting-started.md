@@ -4,9 +4,32 @@ Follow this guide step by step to get a Qt project ready for development.
 It can be any kind of project. But for most 3D printer touch screens we are developing are made with Qt 5.3, and using dimensions of 480x272 pixels.
 
 
-### 2. Copy the necessary files
-Replace the `main.qml` in your file system, and copy `formide.js` which is an API wrapper for `formide-client`.
+### 2. Install formide-shared-ui library
+You can easily install the production version of the library with `npm`:
+```
+npm install printr3d/formide-shared-ui
+```
 
+But if you want to use a specific branch, you can do it with:
+```
+npm install printr3d/formide-shared-ui#branch_name
+```
 
 ### 3. Now you can build your app on top
-By having a main `StackView` in the `main.qml` page, and building all new pages on top, we make sure the `main.qml` stays the same for all different UIs, since it's the base for all of them.
+Make sure you import the library, and that your `main.qml` file is an instance of `FormideNativeUi`.
+So your file should look pretty simple, just as this example:
+
+```
+import QtQuick 2.5
+import QtQuick.Window 2.2
+
+import "node_modules/formide-shared-ui"
+
+FormideNativeUi {
+    visible: true
+    title: qsTr("Name of your Formide app!")
+
+    id:main
+}
+
+```
