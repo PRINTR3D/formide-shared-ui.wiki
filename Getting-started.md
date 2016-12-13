@@ -17,7 +17,8 @@ npm install printr3d/formide-shared-ui#branch_name
 
 ### 3. Now you can build your app on top
 Make sure you import the library, and that your `main.qml` file is an instance of `FormideNativeUi`.
-So to start, you could create your main file as simple as the following example:
+
+To start, you can create your main file as simple as the following example:
 
 ```
 import QtQuick 2.5
