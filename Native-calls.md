@@ -1,60 +1,135 @@
 List of functions provided by the library and how to use them.
 
-#### Auth
+## Auth
 Login functionality and access token.
 
-Login:
+#### Login
 ```
 Formide.auth().login(username, password, callback);
 ```
 
-#### Printer
+#### Get access token
+```
+Formide.auth().getAccessToken();
+```
+
+## Printer
 Control a 3D printer and access its queue.
 
-#### Database
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+####
+```
+Formide.printer(usb_port).
+```
+
+## Database
 Access files, print jobs, images, materials, slice profiles and printers and more.
 
-Files:
+#### Files
 ```
 Formide.database().getFiles(callback);
 ```
 
-Images:
+#### Images
 ```
 Formide.database().images();
 ```
 
-Print Jobs:
+#### Print Jobs
 ```
 Formide.database().getPrintJobs();
 ```
 
-Remove files:
+#### Remove files
 ```
 Formide.database().removeFile();
 ```
 
-Remove print jobs:
+#### Remove print jobs
 ```
 Formide.database().removePrintJob();
 ```
 
-Remove queue items:
+#### Remove queue items
 ```
 Formide.database().removeQueueItem();
 ```
 
-Get materials:
+#### Get materials
 ```
 Formide.database().materials();
 ```
 
-Get slice profiles:
+#### Get slice profiles
 ```
 Formide.database().sliceprofiles();
 ```
 
-Get printers:
+#### Get printers
 ```
 Formide.database().getPrinters();
 ```
