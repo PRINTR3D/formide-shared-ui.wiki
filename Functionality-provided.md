@@ -24,18 +24,3 @@ It connects to Formide and receives notifications for events such as printer con
 A list with the events and how to implement them can be found here. <-- TODO: Add link
 
 
-
-
-
-
-
-
-
-
-
-### OLD. TODO: REMOVE
-
-The `formide.js` library is an API wrapper that implements all calls that can be made to `formide-client`, and provides easy implementation for your Qt app.
-
-### Structure
-There are different services that can be accessed with this library.
