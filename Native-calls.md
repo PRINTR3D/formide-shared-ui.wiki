@@ -146,11 +146,23 @@ Formide.database().sliceprofiles();
 Formide.database().getPrinters();
 ```
 
-#### Slicer
+## Slicer
 Implements functions to use Katana.
 
-#### Update
+#### Slice
+Slice an object with the integrated slicer of The Element. Select model file, slice profile, material and printer.
+
+- modelfile: file id.
+- sliceprofile: slice profile id.
+- material: material id.
+- printer: printer id.
+
+```
+Formide.slicer().slice(modelfile, sliceprofile, material, printer, callback);
+```
+
+## Update
 Get the current version number of `formide-client`, and also the ability to check and perform software updates.
 
-#### Cloud
+## Cloud
 Control the Wi-Fi, get a list of networks, connect to any of them, and generate codes to register a device in your Formide account.
