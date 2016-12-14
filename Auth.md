@@ -1,4 +1,3 @@
-## Auth
 Login functionality and access token.
 
 #### Login
