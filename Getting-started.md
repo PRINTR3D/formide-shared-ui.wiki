@@ -37,6 +37,7 @@ import QtQuick 2.5
 import QtQuick.Window 2.2
 
 import "node_modules/formide-shared-ui"
+import "node_modules/formide-shared-ui/formide/formide.js" as Formide
 
 FormideNativeUi {
     visible: true
