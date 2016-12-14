@@ -164,5 +164,30 @@ Formide.slicer().slice(modelfile, sliceprofile, material, printer, callback);
 ## Update
 Get the current version number of `formide-client`, and also the ability to check and perform software updates.
 
+#### Check for updates
+```
+Formide.update().checkUpdate(callback);
+```
+
+#### Status
+Check the status of the previous update attempt
+
+```
+Formide.update().status(callback);
+```
+
+#### Update
+Performs Element update
+```
+Formide.update().updateElement(callback);
+```
+
+#### Current version
+Get current formide-client version
+```
+Formide.update().current(callback);
+```
+
+
 ## Cloud
 Control the Wi-Fi, get a list of networks, connect to any of them, and generate codes to register a device in your Formide account.
