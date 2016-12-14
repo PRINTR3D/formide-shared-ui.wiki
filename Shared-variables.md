@@ -49,7 +49,7 @@ This is the list of the variables that are shared for your application, and that
 
 #### Wi-Fi Data
 - `ssidToConnect`: Name of network to connect to
-- `wifiList=[]`: Array of SSIDs
+- `wifiList`: Array of SSIDs
 - `isConnectedToWifi`: Boolean
 - `singleNetwork`: Network currently connected to
 - `registrationToken`: Cloud registration token
