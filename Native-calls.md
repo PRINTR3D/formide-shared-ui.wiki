@@ -86,6 +86,11 @@ Formide.printer(usb_port).
 Formide.printer(usb_port).
 ```
 
+####
+```
+Formide.printer(usb_port).
+```
+
 ## Database
 Access files, print jobs, images, materials, slice profiles and printers and more.
 
