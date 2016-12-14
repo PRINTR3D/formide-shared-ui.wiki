@@ -1,4 +1,4 @@
-# Websocket event types
+# Event types
 List of signals that Formide emits in order to handle events.
 
 ### Slicer events
