@@ -1,5 +1,3 @@
-## Formide Native UI
-
 The library provides with some functionality that your application needs.
 
 #### Main variables
