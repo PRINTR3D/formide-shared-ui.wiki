@@ -4,12 +4,12 @@ The library provides with some functionality that your application needs.
 Shared variables used in the whole application.
 This variables are the ones that store all necessary information to run the app, such as printer status, files, current print job, etc.
 
-A list with all shared variables can be found here. <-- TODO: Add link
+A list with all shared variables can be found [here](https://github.com/PRINTR3D/formide-shared-ui/wiki/Shared-variables). 
 
 #### Native calls to `formide-client`
 Functions that implement most of the logic that the app uses to connect to Formide and getting all the information such as file, print job and queue information.
 
-A list with these functions and how to implement them can be found here. <-- TODO: Add link
+A list with these functions and how to implement them can be found [here](https://github.com/PRINTR3D/formide-shared-ui/wiki/Native-calls).
 
 
 #### Timers
