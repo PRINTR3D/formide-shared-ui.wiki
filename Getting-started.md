@@ -15,8 +15,20 @@ But if you want to use a specific branch, you can do it with:
 npm install printr3d/formide-shared-ui#branch_name
 ```
 
-### 3. Now you can build your app on top
-Make sure you import the library, and that your `main.qml` file is an instance of `FormideNativeUi`.
+### 3. Importing the library
+To use all the functionality, the library root folder needs to be imported in Qt:
+```
+import "node_modules/formide-shared-ui"
+```
+
+### 4 Using functions and shared variables
+To make use of all shared variables and the functions provided (for native calls), you will need to import `formide.js` in your QML file:
+```
+import "node_modules/formide-shared-ui/formide/formide.js" as Formide
+```
+
+### 5. Now you can build your app on top
+Make sure your `main.qml` file is an instance of `FormideNativeUi`.
 
 To start, you can create your main file as simple as the following example:
 
@@ -29,8 +41,12 @@ import "node_modules/formide-shared-ui"
 FormideNativeUi {
     visible: true
     title: qsTr("Name of your Formide app!")
-
     id:main
+
+
+    Component.onCompleted: {
+        console.log("Using Formide UI library "+Formide.sharedUiVersion)
+    }
 }
 
 ```
