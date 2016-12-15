@@ -9,5 +9,14 @@ Slice an object with the integrated slicer of The Element. Select model file, sl
 - printer: printer id.
 
 ```
-Formide.slicer().slice(modelfile, sliceprofile, material, printer, callback);
+Formide.slicer().slice(modelfile, sliceprofile, material, printer, (function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
