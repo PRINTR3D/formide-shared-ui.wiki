@@ -9,7 +9,7 @@ List of functions provided by the library and how to use them.
 
 Important: All these functions update the [shared variables](https://github.com/PRINTR3D/formide-shared-ui/wiki/Shared-variables), so there is no need to update them again when the the callback function is called.
 
-For instance, `getFiles()` can be called to update the shared variables, example:
+For instance, `getFiles()` can be called to update the shared variables this way:
 
 ```
 Formide.database().getFiles(function(err,response){
