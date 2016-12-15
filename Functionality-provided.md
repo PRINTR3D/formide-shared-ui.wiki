@@ -19,6 +19,5 @@ The timers are used to trigger actions after certain time, like checking the sta
 Websocket connection to receive and trigger events.
 It connects to Formide and receives notifications for events such as printer connected/disconnected, printer status, printer started/stopped/paused, etc.
 
-A list with the events and how to implement them can be found here. <-- TODO: Add link
-
+A list with the events and how to implement them can be found [here](https://github.com/PRINTR3D/formide-shared-ui/wiki/Websocket-events).
 
