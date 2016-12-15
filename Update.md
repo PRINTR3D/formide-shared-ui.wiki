@@ -2,24 +2,60 @@ Get the current version number of `formide-client`, and also the ability to chec
 
 #### Check for updates
 ```
-Formide.update().checkUpdate(callback);
+Formide.update().checkUpdate((function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Status
 Check the status of the previous update attempt
 
 ```
-Formide.update().status(callback);
+Formide.update().status((function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Update
 Performs Element update
 ```
-Formide.update().updateElement(callback);
+Formide.update().updateElement((function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Current version
 Get current formide-client version
 ```
-Formide.update().current(callback);
+Formide.update().current((function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
