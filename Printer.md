@@ -37,7 +37,16 @@ Formide.printer(usb_port).tune(gcode);
 
 #### Get queue
 ```
-Formide.printer(usb_port).getQueue(callback);
+Formide.printer(usb_port).getQueue((function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Add custom gcode to print jobs
@@ -46,7 +55,16 @@ Formide.printer(usb_port).getQueue(callback);
 - directPrint: Boolean. Print the file after adding it to queue.
 
 ```
-Formide.printer(usb_port).addCustomGcodeToPrintJobs(gcodefileId, addToQueueToo, directPrint, callback);
+Formide.printer(usb_port).addCustomGcodeToPrintJobs(gcodefileId, addToQueueToo, directPrint, (function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Add to Queue
@@ -54,17 +72,44 @@ Formide.printer(usb_port).addCustomGcodeToPrintJobs(gcodefileId, addToQueueToo, 
 - directPrint: Boolean. Print the file after adding it to queue.
 
 ```
-Formide.printer(usb_port).addToQueue(printJobId, directPrint, callback);
+Formide.printer(usb_port).addToQueue(printJobId, directPrint, (function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Print file from file system
 ```
-Formide.printer(usb_port).printFileFromFileSystem(filePath, callback);
+Formide.printer(usb_port).printFileFromFileSystem(filePath, (function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Start (PRINT)
 ```
-Formide.printer(usb_port).start(queueId, callback);
+Formide.printer(usb_port).start(queueId, (function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Pause
