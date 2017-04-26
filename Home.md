@@ -1,4 +1,11 @@
-The `formide-shared-ui` library is the heart of all native user interfaces made in Qt for 3D printers.
-Eventually this library will be able to be used in some other applications, but for now it is mainly focussed on Qt applications.
+This project is a library you can import to create a Qt UI Application, and it provides all necessary functions and timers to make it work with a 3D printer compatible with Formide.
 
-This library provides a simple estructure to start creating your Qt application. Plus it implements all necessary native calls to interact with `formide-client` and its local API.
+At the same time, it is an API wrapper for [Formide Client](https://github.com/printr3d/formide-client-2), including a wide list of functions, classes and event handlers to make the development of your application really easy.
+
+Documentation structure:
+
+- 
+
+- 
+
+- 
