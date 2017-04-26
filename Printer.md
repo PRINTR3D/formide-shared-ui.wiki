@@ -1,5 +1,19 @@
 Control a 3D printer and access its queue.
 
+#### List
+```
+Formide.printer(usb_port).list(function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
+```
+
 #### Home
 ```
 Formide.printer(usb_port).home();
@@ -27,52 +41,35 @@ Formide.printer(usb_port).setBedTemperature(temperature);
 
 #### Gcode
 ```
-Formide.printer(usb_port).gcode(gcode);
+Formide.printer(usb_port).gcode(gcode,function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Tune
 ```
-Formide.printer(usb_port).tune(gcode);
+Formide.printer(usb_port).tune(gcode,function(err,response){
+        if(err)
+        {
+            console.log("Error",JSON.stringify(err))
+        }
+        if(response)
+        {
+            console.log("Response",JSON.stringify(response))
+        }
+    });
 ```
 
 #### Get queue
 ```
 Formide.printer(usb_port).getQueue((function(err,response){
-        if(err)
-        {
-            console.log("Error",JSON.stringify(err))
-        }
-        if(response)
-        {
-            console.log("Response",JSON.stringify(response))
-        }
-    });
-```
-
-#### Add custom gcode to print jobs
-- gcodefileId: File Id.
-- addToQueueToo: Boolean. Add to queue after adding file to print jobs.
-- directPrint: Boolean. Print the file after adding it to queue.
-
-```
-Formide.printer(usb_port).addCustomGcodeToPrintJobs(gcodefileId, addToQueueToo, directPrint, (function(err,response){
-        if(err)
-        {
-            console.log("Error",JSON.stringify(err))
-        }
-        if(response)
-        {
-            console.log("Response",JSON.stringify(response))
-        }
-    });
-```
-
-#### Add to Queue
-- printJobId: Print job Id.
-- directPrint: Boolean. Print the file after adding it to queue.
-
-```
-Formide.printer(usb_port).addToQueue(printJobId, directPrint, (function(err,response){
         if(err)
         {
             console.log("Error",JSON.stringify(err))
@@ -100,7 +97,7 @@ Formide.printer(usb_port).printFileFromFileSystem(filePath, (function(err,respon
 
 #### Start (PRINT)
 ```
-Formide.printer(usb_port).start(queueId, (function(err,response){
+Formide.printer(usb_port).start(queueId, gcode, (function(err,response){
         if(err)
         {
             console.log("Error",JSON.stringify(err))
