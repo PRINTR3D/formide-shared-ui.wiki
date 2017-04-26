@@ -18,9 +18,9 @@ Formide.storage().list(function(err,response){
 
 
 #### Single
-```
 Get single file
 
+```
 Formide.storage().single(filename,function(err,response){
         if(err)
         {
@@ -35,9 +35,9 @@ Formide.storage().single(filename,function(err,response){
 
 
 #### Remove
-```
 Remove single file
 
+```
 Formide.storage().remove(filename,function(err,response){
         if(err)
         {
@@ -52,9 +52,9 @@ Formide.storage().remove(filename,function(err,response){
 
 
 #### Download
-```
 Download file
 
+```
 Formide.storage().download(filename,function(err,response){
         if(err)
         {
