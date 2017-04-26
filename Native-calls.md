@@ -7,22 +7,18 @@ List of functions provided by the library and how to use them.
 
 Important: All these functions update the [shared variables](https://github.com/PRINTR3D/formide-shared-ui/wiki/Shared-variables), so there is no need to update them again when the the callback function is called.
 
-For instance, `getFiles()` can be called to update the shared variables this way:
+For instance, `getPrinterList()` can be called to update the shared variables this way:
 
 ```
-Formide.database().getFiles(function(err,response){
+Formide.printer(usb_port).list(function(err,response){
         if(err)
         {
             console.log("Error",JSON.stringify(err))
         }
         if(response)
         {
-            // The function takes care of updating the shared variable Formide.fileItems
-            // So we do not need to update it here:
-            // fileItems=response;
             console.log("Response",JSON.stringify(response))
         }
     });
 ```
-
 
