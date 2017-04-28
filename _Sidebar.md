@@ -3,6 +3,7 @@
 * [Welcome](https://github.com/PRINTR3D/formide-shared-ui/wiki/Home)
 * [Functionality provided](https://github.com/PRINTR3D/formide-shared-ui/wiki/Functionality-provided)
 * [Getting Started](https://github.com/PRINTR3D/formide-shared-ui/wiki/Getting-started)
+* [Build and Run](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-and-Run)
 * [Shared Variables](https://github.com/PRINTR3D/formide-shared-ui/wiki/Shared-variables)
 * [Native Calls](https://github.com/PRINTR3D/formide-shared-ui/wiki/Native-calls)
     - [Auth](https://github.com/PRINTR3D/formide-shared-ui/wiki/Auth)
