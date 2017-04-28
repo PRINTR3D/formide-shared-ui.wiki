@@ -8,12 +8,12 @@ Start a new Qt Project. It is recommended to use Qt 5.3, since it has been inten
 ### 2. Install formide-shared-ui library
 The library can be installed with `npm` (latest stable release):
 ```
-npm install printr3d/formide-shared-ui
+npm install printr3d/formide-shared-ui --save
 ```
 
 To install a specific branch, it can be done with `npm` as well:
 ```
-npm install printr3d/formide-shared-ui#branch_name
+npm install printr3d/formide-shared-ui#branch_name --save
 ```
 
 ### 3. Importing the library
