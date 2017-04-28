@@ -2,18 +2,14 @@ This is the list of the variables that are shared for your application, and that
 
 #### General
 - `sharedUiVersion`: Defines current version number of shared UI
-
 - `printerStatus`: Information about printer status
 - `flowRateValue`: Current flow rate multiplier
 - `speedMultiplierValue`: current speed multiplier
 
 #### Formide variables retrieved from database
-- `materials`: Array of materials
 - `printers`: Array of printers 
-- `sliceProfiles`: Array of slice profiles
 - `fileItems`:  Array of files
 - `queueItems`: Array of queue items
-- `printJobs`: Array of print jobs
 
 #### Lock screen variables
 - `isLocked`: Boolean
@@ -21,16 +17,7 @@ This is the list of the variables that are shared for your application, and that
 
 #### Current print variables
 - `uniquePrinter`: Printer used for slicing
-- `currentPrintJobId`: Current print job for display
-- `currentPrintJob`: Current print job for display
 - `currentQueueItemId`: Current queue item for display
-
-#### Slice data - used to slice
-- `fileNameSelected`
-- `modelFileSelected`
-- `materialSelected`
-- `qualitySelected`
-- `printerSelected`
 
 #### Error Data - Error messages that will be displayed
 - `usbError`
@@ -38,6 +25,7 @@ This is the list of the variables that are shared for your application, and that
 - `queueError`
 
 #### USB Data
+- `usbAvailable`: Toggle indicating if there is usb drive connected
 - `driveFiles`: Array of files and dirs found
 - `driveListing`: Toggle to see if content is file list or drive list
 - `drivePath`: Current folder path
@@ -45,10 +33,11 @@ This is the list of the variables that are shared for your application, and that
 
 #### Update Data
 - `updateInformation`: Update information from callback
-- `updateAvailable=false`: Boolean
+- `updateAvailable`: Boolean indicating if there is an update available
 
 #### Wi-Fi Data
 - `ssidToConnect`: Name of network to connect to
+- `isHotspot`: Boolean indicating if hotspot mode is active
 - `wifiList`: Array of SSIDs
 - `isConnectedToWifi`: Boolean
 - `singleNetwork`: Network currently connected to
@@ -56,5 +45,6 @@ This is the list of the variables that are shared for your application, and that
 
 #### Formide-client Data
 - `currentClientVersion`: Current version
-- `ipAddress`: Current IP Address
+- `internalIpAddress`: Current internal IP Address
+- `externalIpAddress`: Current external IP Address
 - `macAddress`: Unique MAC address
