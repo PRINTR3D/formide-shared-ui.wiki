@@ -1,8 +1,8 @@
-Follow this guide step by step to get a Qt project ready for development.
+Follow this guide step by step to get started.
 
 ### 1. Start: install Formide Touch
 
-The library can be installed with `npm` (latest stable release):
+The project can be cloned with `npm` (latest stable release):
 ```
 npm install formide-touch --save
 ```
