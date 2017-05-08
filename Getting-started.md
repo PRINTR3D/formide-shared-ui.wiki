@@ -13,7 +13,7 @@ npm install formide-touch --save
 This project offers two possibilities:
 
 - Formide Touch Library (`./lib`): Integrates with Formide Client, providing with all functionality necessary to control your 3D Printers (Cloud queue, monitoring, drivers host software, etc).
-- Formide Touch Interface (`./src`): A working implementation of this library made for 3D Printers with single or dual extrusion.
+- Formide Touch Interface (`./src`): A real working implementation of this library made for 3D Printers with single or dual extrusion.
 
 
 
