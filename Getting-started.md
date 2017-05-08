@@ -19,10 +19,10 @@ This project offers two possibilities:
 
 #### Build Formide Touch Interface
 
-To build Formide Touch Interface, you can follow [these steps](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-Formid-Touch-Interface). 
+To build Formide Touch Interface, you can follow [this guide](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-Formid-Touch-Interface). 
 
 
 #### Include Formide Touch Library in your project
 
-Custom UIs can be made including the functionality of Formide Touch, [guide here](https://github.com/PRINTR3D/formide-shared-ui/wiki/Include-Formide-Touch-Library).
+Alternatively, Custom UIs can be made including the functionality of Formide Touch, following [this other guide](https://github.com/PRINTR3D/formide-shared-ui/wiki/Include-Formide-Touch-Library).
 
