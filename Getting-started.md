@@ -8,7 +8,7 @@ npm install formide-touch --save
 ```
 
 
-### 2. Build formide-touch (interface) or just include the library in your own project
+### 2. Build Formide Touch Interface or just include the library in your own project
 
 This project offers two possibilities:
 
