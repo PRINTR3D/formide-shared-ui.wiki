@@ -19,7 +19,7 @@ This project offers two possibilities:
 
 #### Build Formide Touch Interface
 
-To build Formide Touch Interface, you can follow [this guide](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-Formid-Touch-Interface). 
+To build Formide Touch Interface, you can follow [this guide](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-Formide-Touch-Interface). 
 
 
 #### Include Formide Touch Library in your project
