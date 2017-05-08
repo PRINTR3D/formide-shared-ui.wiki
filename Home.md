@@ -4,7 +4,7 @@ Its integration with [Formide Client](https://github.com/printr3d/formide-client
 
 #### Use the default interface provided, or create your own
 
-You can build this project with the standard interface provided, or you can create your own project, and just include the library `./lib`.
+You can build this project with the standard interface provided, or you can create your own project, and import the library `./lib`.
 
 Wiki index:
 
