@@ -3,7 +3,7 @@ Temporal:
 This is the command line history of a successful Qt installation.
 A script needs to be done out of this.
 
-Note: Files from Qt-rasp2-5.7.0.tar and qtdeps.tar have been included in the repository
+Note: Folders from Qt-rasp2-5.7.0.tar and qtdeps.tar have been included in the repository, under folder `./deps`
 
 ```
     1  ls
