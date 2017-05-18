@@ -11,8 +11,14 @@ Those images have Qt5 and graphics (eglfs) included and it works out the box.
 
 
 ## Installing Qt manually
-(Not working yet). Follow [this steps]() instead.
+
+
+**(Not working yet)** 
 ~~The other way to install Qt is running the script at the root folder of this repository, called `installQt.sh`.~~
+
+
+Follow [this steps](https://github.com/PRINTR3D/formide-shared-ui/wiki) to install Qt.
+
 
 
 # Formide Client
