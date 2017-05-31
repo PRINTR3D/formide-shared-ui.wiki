@@ -5,7 +5,7 @@
 * [Getting started](https://github.com/PRINTR3D/formide-shared-ui/wiki/Getting-started)
 * Usage
     - [Include library](https://github.com/PRINTR3D/formide-shared-ui/wiki/Include-Formide-Touch-Library)
-    - [Build example interface](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-Formide-Touch-Interface)
+    - [Build example interface](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-example-interface)
 * Library
     * [Functionality](https://github.com/PRINTR3D/formide-shared-ui/wiki/Functionality-provided)
     * [Shared variables](https://github.com/PRINTR3D/formide-shared-ui/wiki/Shared-variables)
