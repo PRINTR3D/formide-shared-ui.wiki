@@ -2,7 +2,6 @@
 
 * [Welcome](https://github.com/PRINTR3D/formide-shared-ui/wiki/Home)
 * [Requirements](https://github.com/PRINTR3D/formide-shared-ui/wiki/Requirements)
-* [Getting started](https://github.com/PRINTR3D/formide-shared-ui/wiki/Getting-started)
 * Usage
     - [Include library](https://github.com/PRINTR3D/formide-shared-ui/wiki/Include-Formide-Touch-Library)
     - [Build example interface](https://github.com/PRINTR3D/formide-shared-ui/wiki/Build-example-interface)
