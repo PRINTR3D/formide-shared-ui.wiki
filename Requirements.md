@@ -1,4 +1,3 @@
-# QT
 In order to build or run Formide Touch, having Qt installed in your device is necessary.
 
 ## Raspberry Pi
