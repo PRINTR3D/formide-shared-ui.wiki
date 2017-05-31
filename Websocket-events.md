@@ -1,4 +1,4 @@
-# Event types
+## Event list
 List of signals that Formide emits in order to handle events.
 
 ### Slicer events
@@ -18,7 +18,7 @@ List of signals that Formide emits in order to handle events.
 - `printerResumed`: Triggered when the print has been resumed.
 - `printerStarted`: Triggered when the print has been started.
 
-# How to implement these events
+## Implementation
 This library already handles the Websocket connection, and will emit a signal to the rest of the UI whenever one of these events is received. An example of how to implement it can be found in the next example:
 
 `main.qml`
