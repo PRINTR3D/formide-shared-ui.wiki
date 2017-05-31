@@ -1,20 +1,19 @@
 ### Building
-
-To automate the generation of Makefiles so that only a few lines of information are needed to create each Makefile, `qmake` can be used. In the project folder, run:
+Building the example interface is a 2 step process. First we'll have to generate a Makefile using `qtmake`. To do that, run the following command in the root folder of the repository:
 
 ```
 qmake
 ```
 
-After, the application can be built with:
+You'll need to have qt installed on your machine. See [here]() how to do that.
+
+The next step is running `make` to build the application. You'll also need to clean before that:
+
 ```
-make clean
-make
+make clean && make
 ```
 
-
-### Running
-
+### Running on Linux
 After building the application, a binary is created and it can be executed selecting the correct platform.
 It is recommended to use `EGLFS` to use hardware acceleration:
 
@@ -22,7 +21,5 @@ It is recommended to use `EGLFS` to use hardware acceleration:
 ./formide-touch -platform EGLFS
 ```
 
-
-### Qt Creator
-
-Qt Creator also offers a very easy way to build/run your application for testing. Hit `CTLR + R` or `CMD + R` to build and run.
+### Running on MacOS
+When running `make` on MacOS, the result is a .app file that can be executed by double clicking it from your file system.
