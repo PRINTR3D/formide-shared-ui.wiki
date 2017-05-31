@@ -1,24 +1,30 @@
+### 1. Start a new project
+Start a new QT Project. It is recommended to use QT 5, since it has been intensively tested.
 
+### 2. Initialise NPM and install the library
+For this step you'll need to have NPM (Node Package Manager) installed on your system. It comes out of the box with a fresh [Node.js](https://nodejs.org) install.
 
-### 1 Start
+```
+npm init
+npm install --save printr3d/formide-shared-ui#development
+```
 
-Start a new Qt Project. It is recommended to use Qt 5.3, since it has been intensively tested.
+### 3. Importing the components in QT
+To use all the functionality, the library folder needs to be imported in your QT project:
 
-### 2. Importing the library
-To use all the functionality, the library folder needs to be imported in your Qt project (main file):
 ```
 import "node_modules/formide-touch/lib"
 ```
 
-### 3 Include library to use functions and shared variables
-To make use of all shared variables and the functions provided (for native calls), import the file `formide.js` in the desired QML file:
+### 4. Include the QML functions in QT
+To make use of all shared variables and the functions provided, import the file `formide.js` in the desired QML file:
+
 ```
 import "node_modules/formide-touch/lib/formide/formide.js" as Formide
 ```
 
-### 4. Now you can build your app on top
+### 5. Build your app
 Make sure the file `main.qml` is an instance of `FormideTouchUI`.
-
 Here is an example of a `main.qml` file that can be used as reference:
 
 ```
