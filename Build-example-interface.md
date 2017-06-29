@@ -22,7 +22,7 @@ After building the application, a binary is created and it can be executed selec
 It is recommended to use `EGLFS` to use hardware acceleration:
 
 ```
-./formide-touch -platform EGLFS
+./formide-shared-ui -platform EGLFS
 ```
 
 ### MacOS
